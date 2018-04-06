@@ -1,0 +1,1 @@
+Welcome to the Diamanti's wiki! This repository contains examples of deploying various solutions to Diamanti platform.
